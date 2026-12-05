@@ -1,0 +1,437 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1000" viewBox="0 0 1640 1000" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1640" height="1000" fill="#ffffff"/>
+<text x="30" y="40" font-size="24" font-weight="700" fill="#111">Eczane Yönetim Sistemi – Veritabanı Şeması (EczaneDB)</text>
+<path d="M350,182.5 L325,182.5 L325,113.5 L300,113.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="336" y1="182.5" x2="350" y2="174.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="336" y1="182.5" x2="350" y2="182.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="336" y1="182.5" x2="350" y2="190.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="332" y1="174.5" x2="332" y2="190.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="310" y1="105.5" x2="310" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="316" y1="105.5" x2="316" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<path d="M350,205.5 L315,205.5 L315,263.5 L300,263.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="336" y1="205.5" x2="350" y2="197.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="336" y1="205.5" x2="350" y2="205.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="336" y1="205.5" x2="350" y2="213.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="332" y1="197.5" x2="332" y2="213.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="310" y1="255.5" x2="310" y2="271.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="316" y1="255.5" x2="316" y2="271.5" stroke="#334155" stroke-width="1.8"/>
+<path d="M670,159.5 L645,159.5 L645,113.5 L620,113.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="656" y1="159.5" x2="670" y2="151.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="656" y1="159.5" x2="670" y2="159.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="656" y1="159.5" x2="670" y2="167.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="652" y1="151.5" x2="652" y2="167.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="630" y1="105.5" x2="630" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="636" y1="105.5" x2="636" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<path d="M670,346.5 L655,346.5 L655,113.5 L620,113.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="656" y1="346.5" x2="670" y2="338.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="656" y1="346.5" x2="670" y2="346.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="656" y1="346.5" x2="670" y2="354.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="652" y1="338.5" x2="652" y2="354.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="630" y1="105.5" x2="630" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="636" y1="105.5" x2="636" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<path d="M940,136.5 L970,136.5 L970,113.5 L990,113.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="954" y1="136.5" x2="940" y2="128.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="954" y1="136.5" x2="940" y2="136.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="954" y1="136.5" x2="940" y2="144.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="958" y1="128.5" x2="958" y2="144.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="980" y1="105.5" x2="980" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="974" y1="105.5" x2="974" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<path d="M1260,182.5 L1285,182.5 L1285,113.5 L1310,113.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="1274" y1="182.5" x2="1260" y2="174.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1274" y1="182.5" x2="1260" y2="182.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1274" y1="182.5" x2="1260" y2="190.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1278" y1="174.5" x2="1278" y2="190.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1300" y1="105.5" x2="1300" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1294" y1="105.5" x2="1294" y2="121.5" stroke="#334155" stroke-width="1.8"/>
+<path d="M990,159.5 L958,159.5 L958,563.5 L990,563.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="976" y1="159.5" x2="990" y2="151.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="976" y1="159.5" x2="990" y2="159.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="976" y1="159.5" x2="990" y2="167.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="972" y1="151.5" x2="972" y2="167.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="980" y1="555.5" x2="980" y2="571.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="974" y1="555.5" x2="974" y2="571.5" stroke="#334155" stroke-width="1.8"/>
+<path d="M990,701.5 L965,701.5 L965,683.5 L940,683.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="976" y1="701.5" x2="990" y2="693.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="976" y1="701.5" x2="990" y2="701.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="976" y1="701.5" x2="990" y2="709.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="972" y1="693.5" x2="972" y2="709.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="950" y1="675.5" x2="950" y2="691.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="956" y1="675.5" x2="956" y2="691.5" stroke="#334155" stroke-width="1.8"/>
+<path d="M1310,632.5 L1285,632.5 L1285,563.5 L1260,563.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="1302" y1="624.5" x2="1302" y2="640.5" stroke="#334155" stroke-width="1.8"/>
+<circle cx="1291" cy="632.5" r="5" fill="#fff" stroke="#334155" stroke-width="1.8"/>
+<line x1="1270" y1="555.5" x2="1270" y2="571.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1276" y1="555.5" x2="1276" y2="571.5" stroke="#334155" stroke-width="1.8"/>
+<path d="M1580,823.5 L1610,823.5 L1610,563.5 L1580,563.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<line x1="1594" y1="823.5" x2="1580" y2="815.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1594" y1="823.5" x2="1580" y2="823.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1594" y1="823.5" x2="1580" y2="831.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1598" y1="815.5" x2="1598" y2="831.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1590" y1="555.5" x2="1590" y2="571.5" stroke="#334155" stroke-width="1.8"/>
+<line x1="1596" y1="555.5" x2="1596" y2="571.5" stroke="#334155" stroke-width="1.8"/>
+<rect x="30" y="70" width="270" height="101" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M30,75 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="165.0" y="91" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">Kategoriler</text>
+<rect x="36" y="106" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="48" y="117.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="92" y="118" font-size="13" font-weight="700" fill="#0f172a">KategoriID</text>
+<text x="292" y="118" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="31" y="125" width="268" height="23" fill="#f1f5f9"/>
+<rect x="36" y="129" width="24" height="15" rx="3" fill="#059669"/>
+<text x="48" y="140.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">UQ</text>
+<text x="92" y="141" font-size="13" font-weight="400" fill="#0f172a">KategoriAdi</text>
+<text x="292" y="141" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<text x="92" y="164" font-size="13" font-weight="400" fill="#0f172a">Aciklama</text>
+<text x="292" y="164" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(200)</text>
+<rect x="30" y="220" width="270" height="147" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M30,225 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="165.0" y="241" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">Ureticiler</text>
+<rect x="36" y="256" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="48" y="267.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="92" y="268" font-size="13" font-weight="700" fill="#0f172a">UreticiID</text>
+<text x="292" y="268" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="31" y="275" width="268" height="23" fill="#f1f5f9"/>
+<rect x="36" y="279" width="24" height="15" rx="3" fill="#059669"/>
+<text x="48" y="290.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">UQ</text>
+<text x="92" y="291" font-size="13" font-weight="400" fill="#0f172a">FirmaAdi</text>
+<text x="292" y="291" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(100)</text>
+<text x="92" y="314" font-size="13" font-weight="400" fill="#0f172a">Telefon</text>
+<text x="292" y="314" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(15)</text>
+<rect x="31" y="321" width="268" height="23" fill="#f1f5f9"/>
+<text x="92" y="337" font-size="13" font-weight="400" fill="#0f172a">Email</text>
+<text x="292" y="337" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(100)</text>
+<text x="92" y="360" font-size="13" font-weight="400" fill="#0f172a">Adres</text>
+<text x="292" y="360" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(250)</text>
+<rect x="350" y="70" width="270" height="308" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M350,75 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="485.0" y="91" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">Ilaclar</text>
+<rect x="356" y="106" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="368" y="117.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="412" y="118" font-size="13" font-weight="700" fill="#0f172a">IlacID</text>
+<text x="612" y="118" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="351" y="125" width="268" height="23" fill="#f1f5f9"/>
+<rect x="356" y="129" width="24" height="15" rx="3" fill="#059669"/>
+<text x="368" y="140.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">UQ</text>
+<text x="412" y="141" font-size="13" font-weight="400" fill="#0f172a">Barkod</text>
+<text x="612" y="141" text-anchor="end" font-size="11.5" fill="#64748b">CHAR(13)</text>
+<text x="412" y="164" font-size="13" font-weight="400" fill="#0f172a">IlacAdi</text>
+<text x="612" y="164" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(100)</text>
+<rect x="351" y="171" width="268" height="23" fill="#f1f5f9"/>
+<rect x="356" y="175" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="368" y="186.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="412" y="187" font-size="13" font-weight="400" fill="#0f172a">KategoriID</text>
+<text x="612" y="187" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<rect x="356" y="198" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="368" y="209.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="412" y="210" font-size="13" font-weight="400" fill="#0f172a">UreticiID</text>
+<text x="612" y="210" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<rect x="351" y="217" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="233" font-size="13" font-weight="400" fill="#0f172a">AlisFiyati</text>
+<text x="612" y="233" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(10,2)</text>
+<text x="412" y="256" font-size="13" font-weight="400" fill="#0f172a">SatisFiyati</text>
+<text x="612" y="256" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(10,2)</text>
+<rect x="351" y="263" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="279" font-size="13" font-weight="400" fill="#0f172a">StokMiktari</text>
+<text x="612" y="279" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<text x="412" y="302" font-size="13" font-weight="400" fill="#0f172a">KritikStok</text>
+<text x="612" y="302" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<rect x="351" y="309" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="325" font-size="13" font-weight="400" fill="#0f172a">SonKullanmaTarihi</text>
+<text x="612" y="325" text-anchor="end" font-size="11.5" fill="#64748b">DATE</text>
+<text x="412" y="348" font-size="13" font-weight="400" fill="#0f172a">ReceteTuru</text>
+<text x="612" y="348" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(10)</text>
+<rect x="351" y="355" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="371" font-size="13" font-weight="400" fill="#0f172a">EklenmeTarihi</text>
+<text x="612" y="371" text-anchor="end" font-size="11.5" fill="#64748b">DATETIME</text>
+<rect x="670" y="70" width="270" height="170" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M670,75 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="805.0" y="91" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">SatisDetaylari</text>
+<rect x="676" y="106" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="688" y="117.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="732" y="118" font-size="13" font-weight="700" fill="#0f172a">SatisDetayID</text>
+<text x="932" y="118" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="671" y="125" width="268" height="23" fill="#f1f5f9"/>
+<rect x="676" y="129" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="688" y="140.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="732" y="141" font-size="13" font-weight="400" fill="#0f172a">SatisID</text>
+<text x="932" y="141" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<rect x="676" y="152" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="688" y="163.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="732" y="164" font-size="13" font-weight="400" fill="#0f172a">IlacID</text>
+<text x="932" y="164" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<rect x="671" y="171" width="268" height="23" fill="#f1f5f9"/>
+<text x="732" y="187" font-size="13" font-weight="400" fill="#0f172a">Adet</text>
+<text x="932" y="187" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<text x="732" y="210" font-size="13" font-weight="400" fill="#0f172a">BirimFiyat</text>
+<text x="932" y="210" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(10,2)</text>
+<rect x="671" y="217" width="268" height="23" fill="#f1f5f9"/>
+<text x="732" y="233" font-size="13" font-weight="400" fill="#0f172a">AraToplam</text>
+<text x="932" y="233" text-anchor="end" font-size="11.5" fill="#64748b">hesaplanan</text>
+<rect x="670" y="280" width="270" height="170" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M670,285 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="805.0" y="301" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">IlacFiyatGecmisi</text>
+<rect x="676" y="316" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="688" y="327.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="732" y="328" font-size="13" font-weight="700" fill="#0f172a">GecmisID</text>
+<text x="932" y="328" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="671" y="335" width="268" height="23" fill="#f1f5f9"/>
+<rect x="676" y="339" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="688" y="350.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="732" y="351" font-size="13" font-weight="400" fill="#0f172a">IlacID</text>
+<text x="932" y="351" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<text x="732" y="374" font-size="13" font-weight="400" fill="#0f172a">EskiFiyat</text>
+<text x="932" y="374" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(10,2)</text>
+<rect x="671" y="381" width="268" height="23" fill="#f1f5f9"/>
+<text x="732" y="397" font-size="13" font-weight="400" fill="#0f172a">YeniFiyat</text>
+<text x="932" y="397" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(10,2)</text>
+<text x="732" y="420" font-size="13" font-weight="400" fill="#0f172a">DegisimTarihi</text>
+<text x="932" y="420" text-anchor="end" font-size="11.5" fill="#64748b">DATETIME</text>
+<rect x="671" y="427" width="268" height="23" fill="#f1f5f9"/>
+<text x="732" y="443" font-size="13" font-weight="400" fill="#0f172a">DegistirenKullanici</text>
+<text x="932" y="443" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<rect x="990" y="70" width="270" height="193" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M990,75 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="1125.0" y="91" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">Satislar</text>
+<rect x="996" y="106" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="1008" y="117.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="1052" y="118" font-size="13" font-weight="700" fill="#0f172a">SatisID</text>
+<text x="1252" y="118" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="991" y="125" width="268" height="23" fill="#f1f5f9"/>
+<text x="1052" y="141" font-size="13" font-weight="400" fill="#0f172a">SatisTarihi</text>
+<text x="1252" y="141" text-anchor="end" font-size="11.5" fill="#64748b">DATETIME</text>
+<rect x="996" y="152" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="1008" y="163.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="1052" y="164" font-size="13" font-weight="400" fill="#0f172a">CalisanID</text>
+<text x="1252" y="164" text-anchor="end" font-size="11.5" fill="#64748b">INT NULL</text>
+<rect x="991" y="171" width="268" height="23" fill="#f1f5f9"/>
+<rect x="996" y="175" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="1008" y="186.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="1052" y="187" font-size="13" font-weight="400" fill="#0f172a">MusteriID</text>
+<text x="1252" y="187" text-anchor="end" font-size="11.5" fill="#64748b">INT NULL</text>
+<text x="1052" y="210" font-size="13" font-weight="400" fill="#0f172a">ReceteNo</text>
+<text x="1252" y="210" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(20)</text>
+<rect x="991" y="217" width="268" height="23" fill="#f1f5f9"/>
+<text x="1052" y="233" font-size="13" font-weight="400" fill="#0f172a">OdemeTuru</text>
+<text x="1252" y="233" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(15)</text>
+<text x="1052" y="256" font-size="13" font-weight="400" fill="#0f172a">ToplamTutar</text>
+<text x="1252" y="256" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(12,2)</text>
+<rect x="1310" y="70" width="270" height="193" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M1310,75 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="1445.0" y="91" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">Musteriler</text>
+<rect x="1316" y="106" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="1328" y="117.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="1372" y="118" font-size="13" font-weight="700" fill="#0f172a">MusteriID</text>
+<text x="1572" y="118" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="1311" y="125" width="268" height="23" fill="#f1f5f9"/>
+<rect x="1316" y="129" width="24" height="15" rx="3" fill="#059669"/>
+<text x="1328" y="140.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">UQ</text>
+<text x="1372" y="141" font-size="13" font-weight="400" fill="#0f172a">TCKimlikNo</text>
+<text x="1572" y="141" text-anchor="end" font-size="11.5" fill="#64748b">CHAR(11) NULL</text>
+<text x="1372" y="164" font-size="13" font-weight="400" fill="#0f172a">Ad</text>
+<text x="1572" y="164" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<rect x="1311" y="171" width="268" height="23" fill="#f1f5f9"/>
+<text x="1372" y="187" font-size="13" font-weight="400" fill="#0f172a">Soyad</text>
+<text x="1572" y="187" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<text x="1372" y="210" font-size="13" font-weight="400" fill="#0f172a">Telefon</text>
+<text x="1572" y="210" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(15)</text>
+<rect x="1311" y="217" width="268" height="23" fill="#f1f5f9"/>
+<text x="1372" y="233" font-size="13" font-weight="400" fill="#0f172a">SosyalGuvence</text>
+<text x="1572" y="233" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(20)</text>
+<text x="1372" y="256" font-size="13" font-weight="400" fill="#0f172a">KayitTarihi</text>
+<text x="1572" y="256" text-anchor="end" font-size="11.5" fill="#64748b">DATETIME</text>
+<rect x="670" y="640" width="270" height="101" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M670,645 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="805.0" y="661" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">Gorevler</text>
+<rect x="676" y="676" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="688" y="687.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="732" y="688" font-size="13" font-weight="700" fill="#0f172a">GorevID</text>
+<text x="932" y="688" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="671" y="695" width="268" height="23" fill="#f1f5f9"/>
+<rect x="676" y="699" width="24" height="15" rx="3" fill="#059669"/>
+<text x="688" y="710.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">UQ</text>
+<text x="732" y="711" font-size="13" font-weight="400" fill="#0f172a">GorevAdi</text>
+<text x="932" y="711" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<text x="732" y="734" font-size="13" font-weight="400" fill="#0f172a">Aciklama</text>
+<text x="932" y="734" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(200)</text>
+<rect x="990" y="520" width="270" height="308" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M990,525 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="1125.0" y="541" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">Calisanlar</text>
+<rect x="996" y="556" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="1008" y="567.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="1052" y="568" font-size="13" font-weight="700" fill="#0f172a">CalisanID</text>
+<text x="1252" y="568" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="991" y="575" width="268" height="23" fill="#f1f5f9"/>
+<rect x="996" y="579" width="24" height="15" rx="3" fill="#059669"/>
+<text x="1008" y="590.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">UQ</text>
+<text x="1052" y="591" font-size="13" font-weight="400" fill="#0f172a">TCKimlikNo</text>
+<text x="1252" y="591" text-anchor="end" font-size="11.5" fill="#64748b">CHAR(11)</text>
+<text x="1052" y="614" font-size="13" font-weight="400" fill="#0f172a">Ad</text>
+<text x="1252" y="614" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<rect x="991" y="621" width="268" height="23" fill="#f1f5f9"/>
+<text x="1052" y="637" font-size="13" font-weight="400" fill="#0f172a">Soyad</text>
+<text x="1252" y="637" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<text x="1052" y="660" font-size="13" font-weight="400" fill="#0f172a">Cinsiyet</text>
+<text x="1252" y="660" text-anchor="end" font-size="11.5" fill="#64748b">NCHAR(1)</text>
+<rect x="991" y="667" width="268" height="23" fill="#f1f5f9"/>
+<text x="1052" y="683" font-size="13" font-weight="400" fill="#0f172a">DogumTarihi</text>
+<text x="1252" y="683" text-anchor="end" font-size="11.5" fill="#64748b">DATE</text>
+<rect x="996" y="694" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="1008" y="705.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="1052" y="706" font-size="13" font-weight="400" fill="#0f172a">GorevID</text>
+<text x="1252" y="706" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<rect x="991" y="713" width="268" height="23" fill="#f1f5f9"/>
+<text x="1052" y="729" font-size="13" font-weight="400" fill="#0f172a">Telefon</text>
+<text x="1252" y="729" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(15)</text>
+<text x="1052" y="752" font-size="13" font-weight="400" fill="#0f172a">Email</text>
+<text x="1252" y="752" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(100)</text>
+<rect x="991" y="759" width="268" height="23" fill="#f1f5f9"/>
+<text x="1052" y="775" font-size="13" font-weight="400" fill="#0f172a">Adres</text>
+<text x="1252" y="775" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(250)</text>
+<text x="1052" y="798" font-size="13" font-weight="400" fill="#0f172a">IseGirisTarihi</text>
+<text x="1252" y="798" text-anchor="end" font-size="11.5" fill="#64748b">DATE</text>
+<rect x="991" y="805" width="268" height="23" fill="#f1f5f9"/>
+<text x="1052" y="821" font-size="13" font-weight="400" fill="#0f172a">Maas</text>
+<text x="1252" y="821" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(10,2)</text>
+<rect x="1310" y="520" width="270" height="216" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M1310,525 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="1445.0" y="541" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">Kullanicilar</text>
+<rect x="1316" y="556" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="1328" y="567.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="1372" y="568" font-size="13" font-weight="700" fill="#0f172a">KullaniciID</text>
+<text x="1572" y="568" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="1311" y="575" width="268" height="23" fill="#f1f5f9"/>
+<rect x="1316" y="579" width="24" height="15" rx="3" fill="#059669"/>
+<text x="1328" y="590.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">UQ</text>
+<text x="1372" y="591" font-size="13" font-weight="400" fill="#0f172a">KullaniciAdi</text>
+<text x="1572" y="591" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(30)</text>
+<text x="1372" y="614" font-size="13" font-weight="400" fill="#0f172a">SifreHash</text>
+<text x="1572" y="614" text-anchor="end" font-size="11.5" fill="#64748b">VARBINARY(32)</text>
+<rect x="1311" y="621" width="268" height="23" fill="#f1f5f9"/>
+<rect x="1316" y="625" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="1328" y="636.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="1372" y="637" font-size="13" font-weight="400" fill="#0f172a">CalisanID</text>
+<text x="1572" y="637" text-anchor="end" font-size="11.5" fill="#64748b">INT NULL</text>
+<text x="1372" y="660" font-size="13" font-weight="400" fill="#0f172a">AdminMi</text>
+<text x="1572" y="660" text-anchor="end" font-size="11.5" fill="#64748b">BIT</text>
+<rect x="1311" y="667" width="268" height="23" fill="#f1f5f9"/>
+<text x="1372" y="683" font-size="13" font-weight="400" fill="#0f172a">Aktif</text>
+<text x="1572" y="683" text-anchor="end" font-size="11.5" fill="#64748b">BIT</text>
+<text x="1372" y="706" font-size="13" font-weight="400" fill="#0f172a">OlusturmaTarihi</text>
+<text x="1572" y="706" text-anchor="end" font-size="11.5" fill="#64748b">DATETIME</text>
+<rect x="1311" y="713" width="268" height="23" fill="#f1f5f9"/>
+<text x="1372" y="729" font-size="13" font-weight="400" fill="#0f172a">SonGirisTarihi</text>
+<text x="1572" y="729" text-anchor="end" font-size="11.5" fill="#64748b">DATETIME</text>
+<rect x="1310" y="780" width="270" height="170" rx="5" fill="#fff" stroke="#1e40af" stroke-width="1.8"/>
+<path d="M1310,785 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#1e40af"/>
+<text x="1445.0" y="801" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">KullaniciYetkileri</text>
+<rect x="1316" y="816" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="1328" y="827.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<rect x="1343" y="816" width="24" height="15" rx="3" fill="#2563eb"/>
+<text x="1355" y="827.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text>
+<text x="1372" y="828" font-size="13" font-weight="700" fill="#0f172a">KullaniciID</text>
+<text x="1572" y="828" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<rect x="1311" y="835" width="268" height="23" fill="#f1f5f9"/>
+<rect x="1316" y="839" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="1328" y="850.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="1372" y="851" font-size="13" font-weight="700" fill="#0f172a">Modul</text>
+<text x="1572" y="851" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(20)</text>
+<text x="1372" y="874" font-size="13" font-weight="400" fill="#0f172a">Okuma</text>
+<text x="1572" y="874" text-anchor="end" font-size="11.5" fill="#64748b">BIT</text>
+<rect x="1311" y="881" width="268" height="23" fill="#f1f5f9"/>
+<text x="1372" y="897" font-size="13" font-weight="400" fill="#0f172a">Ekleme</text>
+<text x="1572" y="897" text-anchor="end" font-size="11.5" fill="#64748b">BIT</text>
+<text x="1372" y="920" font-size="13" font-weight="400" fill="#0f172a">Guncelleme</text>
+<text x="1572" y="920" text-anchor="end" font-size="11.5" fill="#64748b">BIT</text>
+<rect x="1311" y="927" width="268" height="23" fill="#f1f5f9"/>
+<text x="1372" y="943" font-size="13" font-weight="400" fill="#0f172a">Silme</text>
+<text x="1572" y="943" text-anchor="end" font-size="11.5" fill="#64748b">BIT</text>
+<rect x="30" y="520" width="270" height="331" rx="5" fill="#fff" stroke="#64748b" stroke-width="1.8" stroke-dasharray="7,4"/>
+<path d="M30,525 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#64748b"/>
+<text x="165.0" y="541" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">SilinmisIlacKayitlari</text>
+<rect x="36" y="556" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="48" y="567.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="92" y="568" font-size="13" font-weight="700" fill="#0f172a">SilinmeID</text>
+<text x="292" y="568" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="31" y="575" width="268" height="23" fill="#f1f5f9"/>
+<text x="92" y="591" font-size="13" font-weight="400" fill="#0f172a">IlacID</text>
+<text x="292" y="591" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<text x="92" y="614" font-size="13" font-weight="400" fill="#0f172a">Barkod</text>
+<text x="292" y="614" text-anchor="end" font-size="11.5" fill="#64748b">CHAR(13)</text>
+<rect x="31" y="621" width="268" height="23" fill="#f1f5f9"/>
+<text x="92" y="637" font-size="13" font-weight="400" fill="#0f172a">IlacAdi</text>
+<text x="292" y="637" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(100)</text>
+<text x="92" y="660" font-size="13" font-weight="400" fill="#0f172a">KategoriID</text>
+<text x="292" y="660" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<rect x="31" y="667" width="268" height="23" fill="#f1f5f9"/>
+<text x="92" y="683" font-size="13" font-weight="400" fill="#0f172a">UreticiID</text>
+<text x="292" y="683" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<text x="92" y="706" font-size="13" font-weight="400" fill="#0f172a">AlisFiyati</text>
+<text x="292" y="706" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(10,2)</text>
+<rect x="31" y="713" width="268" height="23" fill="#f1f5f9"/>
+<text x="92" y="729" font-size="13" font-weight="400" fill="#0f172a">SatisFiyati</text>
+<text x="292" y="729" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(10,2)</text>
+<text x="92" y="752" font-size="13" font-weight="400" fill="#0f172a">StokMiktari</text>
+<text x="292" y="752" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<rect x="31" y="759" width="268" height="23" fill="#f1f5f9"/>
+<text x="92" y="775" font-size="13" font-weight="400" fill="#0f172a">SonKullanmaTarihi</text>
+<text x="292" y="775" text-anchor="end" font-size="11.5" fill="#64748b">DATE</text>
+<text x="92" y="798" font-size="13" font-weight="400" fill="#0f172a">ReceteTuru</text>
+<text x="292" y="798" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(10)</text>
+<rect x="31" y="805" width="268" height="23" fill="#f1f5f9"/>
+<text x="92" y="821" font-size="13" font-weight="400" fill="#0f172a">SilinmeTarihi</text>
+<text x="292" y="821" text-anchor="end" font-size="11.5" fill="#64748b">DATETIME</text>
+<text x="92" y="844" font-size="13" font-weight="400" fill="#0f172a">SilenKullanici</text>
+<text x="292" y="844" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<rect x="350" y="520" width="270" height="308" rx="5" fill="#fff" stroke="#64748b" stroke-width="1.8" stroke-dasharray="7,4"/>
+<path d="M350,525 a5,5 0 0 1 5,-5 h260 a5,5 0 0 1 5,5 v27 h-270 z" fill="#64748b"/>
+<text x="485.0" y="541" text-anchor="middle" font-size="14.5" font-weight="700" fill="#fff">SilinmisCalisanKayitlari</text>
+<rect x="356" y="556" width="24" height="15" rx="3" fill="#d97706"/>
+<text x="368" y="567.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text>
+<text x="412" y="568" font-size="13" font-weight="700" fill="#0f172a">SilinmeID</text>
+<text x="612" y="568" text-anchor="end" font-size="11.5" fill="#64748b">INT IDENTITY</text>
+<rect x="351" y="575" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="591" font-size="13" font-weight="400" fill="#0f172a">CalisanID</text>
+<text x="612" y="591" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<text x="412" y="614" font-size="13" font-weight="400" fill="#0f172a">TCKimlikNo</text>
+<text x="612" y="614" text-anchor="end" font-size="11.5" fill="#64748b">CHAR(11)</text>
+<rect x="351" y="621" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="637" font-size="13" font-weight="400" fill="#0f172a">Ad</text>
+<text x="612" y="637" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<text x="412" y="660" font-size="13" font-weight="400" fill="#0f172a">Soyad</text>
+<text x="612" y="660" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<rect x="351" y="667" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="683" font-size="13" font-weight="400" fill="#0f172a">GorevID</text>
+<text x="612" y="683" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+<text x="412" y="706" font-size="13" font-weight="400" fill="#0f172a">Telefon</text>
+<text x="612" y="706" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(15)</text>
+<rect x="351" y="713" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="729" font-size="13" font-weight="400" fill="#0f172a">Email</text>
+<text x="612" y="729" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(100)</text>
+<text x="412" y="752" font-size="13" font-weight="400" fill="#0f172a">IseGirisTarihi</text>
+<text x="612" y="752" text-anchor="end" font-size="11.5" fill="#64748b">DATE</text>
+<rect x="351" y="759" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="775" font-size="13" font-weight="400" fill="#0f172a">Maas</text>
+<text x="612" y="775" text-anchor="end" font-size="11.5" fill="#64748b">DECIMAL(10,2)</text>
+<text x="412" y="798" font-size="13" font-weight="400" fill="#0f172a">SilinmeTarihi</text>
+<text x="612" y="798" text-anchor="end" font-size="11.5" fill="#64748b">DATETIME</text>
+<rect x="351" y="805" width="268" height="23" fill="#f1f5f9"/>
+<text x="412" y="821" font-size="13" font-weight="400" fill="#0f172a">SilenKullanici</text>
+<text x="612" y="821" text-anchor="end" font-size="11.5" fill="#64748b">NVARCHAR(50)</text>
+<text x="30" y="506" font-size="13" font-style="italic" fill="#475569">Arşiv tabloları (FK ilişkisi yok, trigger'lar tarafından doldurulur)</text>
+<rect x="30" y="880" width="590" height="100" rx="6" fill="#fafafa" stroke="#999"/>
+<text x="44" y="904" font-size="14" font-weight="700">Gösterim</text>
+<rect x="44" y="916" width="24" height="15" rx="3" fill="#d97706"/><text x="56" y="927.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">PK</text><text x="76" y="928" font-size="13">Birincil anahtar</text>
+<rect x="229" y="916" width="24" height="15" rx="3" fill="#2563eb"/><text x="241" y="927.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">FK</text><text x="261" y="928" font-size="13">Yabancı anahtar</text>
+<rect x="414" y="916" width="24" height="15" rx="3" fill="#059669"/><text x="426" y="927.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">UQ</text><text x="446" y="928" font-size="13">Benzersiz (UNIQUE)</text>
+<line x1="54" y1="950" x2="54" y2="966" stroke="#334155" stroke-width="1.8"/>
+<line x1="60" y1="950" x2="60" y2="966" stroke="#334155" stroke-width="1.8"/>
+<line x1="44" y1="958" x2="80" y2="958" stroke="#334155" stroke-width="1.8"/><text x="88" y="963" font-size="13">Bir (PK tarafı)</text>
+<line x1="244" y1="958" x2="230" y2="950" stroke="#334155" stroke-width="1.8"/>
+<line x1="244" y1="958" x2="230" y2="958" stroke="#334155" stroke-width="1.8"/>
+<line x1="244" y1="958" x2="230" y2="966" stroke="#334155" stroke-width="1.8"/>
+<line x1="248" y1="950" x2="248" y2="966" stroke="#334155" stroke-width="1.8"/>
+<line x1="230" y1="958" x2="266" y2="958" stroke="#334155" stroke-width="1.8"/><text x="274" y="963" font-size="13">Çok (FK tarafı)</text>
+<line x1="428" y1="950" x2="428" y2="966" stroke="#334155" stroke-width="1.8"/>
+<circle cx="439" cy="958" r="5" fill="#fff" stroke="#334155" stroke-width="1.8"/>
+<line x1="420" y1="958" x2="456" y2="958" stroke="#334155" stroke-width="1.8"/><text x="464" y="963" font-size="13">Sıfır veya bir</text>
+</svg>

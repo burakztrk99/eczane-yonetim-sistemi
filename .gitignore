@@ -1,0 +1,9 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Yedek dosyaları
+*.bak

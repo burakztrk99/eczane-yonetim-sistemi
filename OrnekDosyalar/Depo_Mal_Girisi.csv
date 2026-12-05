@@ -1,0 +1,11 @@
+﻿Barkod;İlaç Adı;Kategori;Üretici;Alış Fiyatı;Satış Fiyatı;Stok;Kritik Stok;Son Kul. Tarihi;Reçete Türü
+8699514010012;Parol 500 mg 20 Tablet;Ağrı Kesici;Deva Holding;19,00;31,50;100;20;31.05.2028;Normal
+8699514010180;Norvasc 5 mg 30 Tablet;Kalp ve Tansiyon;Pfizer;85,00;136,00;30;10;30.04.2028;Normal
+8699514010067;Cipro 500 mg 14 Tablet;Antibiyotik;Bayer Türk;70,00;112,30;20;10;28.02.2028;Normal
+8699514010265;Dolorex 50 mg 20 Tablet;Ağrı Kesici;Abdi İbrahim;42,00;67,90;40;10;31.12.2027;Normal
+8699514010272;Muscoril 4 mg 20 Kapsül;Ağrı Kesici;Sanofi;55,00;88,00;25;5;30.09.2027;Normal
+8699514010289;Zinco 15 mg 30 Tablet;Vitamin ve Mineral;Nobel İlaç;35,00;57,50;60;10;31.03.2028;Normal
+8699514010296;Ventolin İnhaler 100 mcg;Solunum Sistemi;GSK;80,00;128,50;15;5;31.01.2028;Normal
+869951401030;Hatalı Barkodlu İlaç;Ağrı Kesici;Deva Holding;10,00;15,00;5;5;31.12.2027;Normal
+8699514010319;Zararına Fiyatlı İlaç;Ağrı Kesici;Deva Holding;50,00;40,00;5;5;31.12.2027;Normal
+8699514010326;Tarihi Geçmiş İlaç;Ağrı Kesici;Deva Holding;10,00;15,00;5;5;01.01.2025;Normal

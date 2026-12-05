@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyTitle>Eczane Yönetim Sistemi</AssemblyTitle>
+    <RootNamespace>EczaneUygulama</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- SQL Server bağlantısı -->
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+    <!-- Raporları PDF olarak kaydetmek için -->
+    <PackageReference Include="QuestPDF" Version="2026.9.2" />
+    <!-- Excel (.xlsx) okuma / yazma için -->
+    <PackageReference Include="ClosedXML" Version="0.105.1" />
+  </ItemGroup>
+
+</Project>
